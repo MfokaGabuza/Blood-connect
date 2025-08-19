@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+       <head>
+            <meta charset="UTF-8"/>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+            <title>Schedule Donation page</title>
+            <link rel="stylesheet" href="style.css">
+            <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-bqI+gJUM0+aEb9PYCI4g2rboHE2mvBjM2bxy6Qld6K3Ry0Wm6WJf5nFt1pDaOQnRpnELxZqE4vU1UcwOxETv+g==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+            <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"integrity="sha256-sA+e2jtmkG6mM0H+trYURa3wz0k2a2b4mQv+X0g9g2k=" crossorigin=""/>
+
+       </head>
+          <body>
+              <header>
+                  <nav>
+                    <h1>BloodConnect 🩸</h1>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="personalised-dashboard.html">Stats</a></li>
+                        <li><a href="donate.html">Donate</a></li>
+                    </ul>
+                  </nav>
+              </header>
+
+            
+                    <main class="donate-page">
+                        
+
+                        <!-- Schedule Donation Form -->
+                        <section class="schedule-form">
+                                <h2>Schedule a Donation</h2>
+                    <form id="donationForm">
+                                <label for="center">Select Center:</label>
+                            <select id="center" required>
+                                <option value="">-- Choose Center --</option>
+                                <option>City Hospital</option>
+                                <option>SANBS Greenstone Donor Center <Center></Center></option>
+                            </select>
+
+                            <label for="date">Date:</label>
+                            <input type="date" id="date" required />
+
+                            <label for="time">Time:</label>
+                            <input type="time" id="time" required />
+
+                            <button type="submit" class="btn">Schedule</button>
+                  </form>
+                        
+              </main>
+
+              <footer>
+                <p>&copy; 2025 BloodConnect | Made with 🩸</p>
+              </footer> 
+              <script src=""https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"integrity="sha256-o9N1j7k3b6f8hf3mQWwS6bXWqkK4j3mY0+6b0Q1hvW4=" crossorigin="""></script>
+
+              <script src="script.js"></script>
+          </body>
+</html>
